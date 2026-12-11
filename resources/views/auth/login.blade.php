@@ -4,6 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RealEstateSys - Login</title>
+<!-- Link previews (LinkedIn, Slack, X): the image is public/og-image.jpg -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Property Management System: live demo">
+<meta property="og:description" content="Team-built Laravel booking platform for admins, employees and customers. Try it with one-click demo logins.">
+<meta property="og:url" content="https://property-management-hasan.vercel.app/login">
+<meta property="og:image" content="https://property-management-hasan.vercel.app/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="{{ asset('logo.png') }}">
 <script src="https://cdn.tailwindcss.com"></script>
